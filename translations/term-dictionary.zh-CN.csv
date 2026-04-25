@@ -1,0 +1,400 @@
+source,target
+Add Artifact,添加依赖包
+Add Artifacts,添加依赖包
+Add Driver Artifacts,添加驱动依赖
+Add Files,添加文件
+Add Remote URL,添加远程 URL
+Add Repository,添加仓库
+Mount Repository,挂载仓库
+Add Selection as Template,将选区添加为模板
+Detect Numbers,识别数字
+Status Bar Aggregation,状态栏聚合
+Ask AI Assistant,询问 AI 助手
+AI Assistant,AI 助手
+Explain Error,解释错误
+Chat History,聊天历史
+New Chat,新建聊天
+View Context,查看上下文
+Auto-detect Viewer,自动识别查看器
+Value Viewer,值查看器
+Record Viewer,记录查看器
+Document Viewer,文档查看器
+Aggregates Viewer,聚合查看器
+Object View,对象视图
+Object Views,对象视图
+Metadata Cache,元数据缓存
+Refresh Metadata Cache,刷新元数据缓存
+Clear Metadata Cache,清空元数据缓存
+Reset Metadata Cache,重置元数据缓存
+Reload with Sorting as ORDER BY,按当前排序重新加载为 ORDER BY
+Reset Grid,重置表格
+Set Default Values,设置默认值
+Set Previously Used Values,设置上次使用值
+Close Variables window and Execute,关闭变量窗口并执行
+Driver Manager,驱动管理器
+Tool Properties,工具属性
+User Guide,用户指南
+Contact Support,联系支持
+Check for Updates,检查更新
+License Key,许可证密钥
+About DbVisualizer,关于 DbVisualizer
+Open File,打开文件
+Open Recent,打开最近文件
+Save File,保存文件
+Save All Files,保存所有文件
+Save As,另存为
+Revert File,还原文件
+Compare File,比较文件
+Import Settings,导入设置
+Export Settings,导出设置
+Export Text,导出文本
+Export Chart,导出图表
+Export Graph,导出图形
+Export Grid,导出表格
+Export Dataset,导出数据集
+Import Table Data,导入表数据
+Print Preview,打印预览
+Close Window,关闭窗口
+Copy Database URL,复制数据库 URL
+Copy Selection As,复制选中内容为
+Copy to New Editor,复制到新编辑器
+Search Database,搜索数据库
+Generate Filter & Sort,生成过滤与排序
+Generate ORDER BY,生成 ORDER BY
+Include Grid Sorting,包含表格排序
+Script to SQL Commander,生成脚本到 SQL 编辑器
+Set Selected Cells,设置选中单元格
+Fit Columns,适应列宽
+Auto Resize,自动调整
+Auto Resize Columns,自动调整列宽
+Clear Log,清空日志
+Load Log,加载日志
+Save Log,保存日志
+Enable Logging to Window,启用窗口日志
+Disable Logging to Window,禁用窗口日志
+Start Recording,开始录制
+Stop Recording,停止录制
+Play Macro,播放宏
+Record Macro,录制宏
+Show Special Characters,显示特殊字符
+Toggle Comment,切换注释
+Comment Line,注释行
+Comment Statement,注释语句
+Uppercase,转为大写
+Lowercase,转为小写
+Expand All,全部展开
+Collapse All,全部折叠
+Expand Selection,展开选区
+Collapse Selection,折叠选区
+Go to Line,跳转到行
+Find and Replace,查找和替换
+Find Next,查找下一个
+Find Previous,查找上一个
+Select Current Statement,选择当前语句
+Select Next Statement,选择下一条语句
+Select Previous Statement,选择上一条语句
+Execute Current,执行当前
+Execute Selected,执行选中内容
+Execute Buffer,执行全部内容
+Execute Script,执行脚本
+Stop Execution,停止执行
+Force Stop,强制停止
+Commit All,全部提交
+Rollback All,全部回滚
+Auto Commit On,开启自动提交
+Auto Commit Off,关闭自动提交
+Reconnect and Execute,重新连接并执行
+Connect and Execute,连接并执行
+Database Connection,数据库连接
+Database Connections,数据库连接
+Database Objects,数据库对象
+Database Objects Tree,数据库对象树
+Table Data,表数据
+Editable Grid,可编辑表格
+Data Grid,数据表格
+Result Set,结果集
+Result Sets,结果集
+SQL History,SQL 历史
+SQL Log,SQL 日志
+SQL Preview,SQL 预览
+SQL Formatting,SQL 格式化
+Query Builder,查询构建器
+Procedure Editor,过程编辑器
+Key Bindings,快捷键
+Keyboard Shortcuts,键盘快捷键
+File Chooser,文件选择器
+New Folder,新建文件夹
+New File,新建文件
+Delete File,删除文件
+Rename File,重命名文件
+Open in Explorer,在资源管理器中打开
+Copy Path,复制路径
+Copy Name,复制名称
+Copy Value,复制值
+Copy Rows,复制行
+Copy Cells,复制单元格
+Paste Rows,粘贴行
+Insert Row,插入行
+Delete Row,删除行
+Duplicate Row,复制行
+Filter Editor,过滤编辑器
+Sort Ascending,升序排序
+Sort Descending,降序排序
+No Sorting,取消排序
+Column Chooser,列选择器
+Show Columns,显示列
+Hide Columns,隐藏列
+Freeze Columns,冻结列
+Unfreeze Columns,取消冻结列
+Download,下载
+Upload,上传
+Upgrade,升级
+Scan,扫描
+Verify,验证
+Browse,浏览
+Choose,选择
+Open Recent SQL Files,打开最近 SQL 文件
+Add,添加
+Artifact,依赖包
+Artifacts,依赖包
+Maven Artifact,Maven 依赖
+Maven Artifacts,Maven 依赖
+Remote URL,远程 URL
+Repository,仓库
+Repositories,仓库
+URL,URL
+Remote,远程
+Status Bar,状态栏
+Aggregation,聚合
+Assistant,助手
+Ask,询问
+Chat,聊天
+Send,发送
+Context,上下文
+Auto-detect,自动识别
+Viewer,查看器
+Toolbar,工具栏
+Popup,弹出菜单
+Menu,菜单
+Navigator,导航器
+Folder,文件夹
+Folders,文件夹
+Path,路径
+Directory,目录
+Template,模板
+Templates,模板
+Open Object,打开对象
+Floating,浮动
+Dock,停靠
+Docked,已停靠
+Undock,取消停靠
+Float,浮动
+Tab,标签页
+Tabs,标签页
+New Tab,新建标签页
+Close Tab,关闭标签页
+Close All,全部关闭
+Close Others,关闭其他
+Keep Open,保持打开
+Modified,已修改
+Uncommitted,未提交
+Transaction,事务
+Transactions,事务
+Autoscroll,自动滚动
+Auto Reload,自动刷新
+Reload Current View,重新加载当前视图
+Load,加载
+Loaded,已加载
+Loading,正在加载
+Open,打开
+Close,关闭
+Start,开始
+Pause,暂停
+Resume,继续
+Properties,属性
+Manager,管理器
+Configuration,配置
+Configure,配置
+Edit,编辑
+Remove,移除
+Create,创建
+Create New,新建
+Compare,比较
+Preview,预览
+Chart,图表
+Graph,图形
+Text,文本
+Image,图像
+JSON,JSON
+XML,XML
+CSV,CSV
+HTML,HTML
+Excel,Excel
+Clipboard,剪贴板
+System Clipboard,系统剪贴板
+to,到
+with,使用
+and,和
+for,用于
+from,从
+in,在
+of,的
+File,文件
+Edit,编辑
+View,视图
+Database,数据库
+Databases,数据库
+SQL Commander,SQL 编辑器
+SQL Editor,SQL 编辑器
+Editor,编辑器
+Tools,工具
+Window,窗口
+Windows,窗口
+Help,帮助
+Workspace,工作区
+Workspaces,工作区
+Driver,驱动
+Drivers,驱动
+Connection,连接
+Connections,连接
+Connect,连接
+Disconnect,断开连接
+Reconnect,重新连接
+Open,打开
+Close,关闭
+Exit,退出
+New,新建
+Save,保存
+Save As,另存为
+Save All,全部保存
+Reload,重新加载
+Refresh,刷新
+Reset,重置
+Import,导入
+Export,导出
+Print,打印
+Print Preview,打印预览
+Preferences,首选项
+Properties,属性
+Settings,设置
+Options,选项
+Copy,复制
+Copy to,复制到
+Paste,粘贴
+Cut,剪切
+Delete,删除
+Remove,移除
+Rename,重命名
+Find,查找
+Replace,替换
+Search,搜索
+Goto,转到
+Select,选择
+Select All,全选
+Undo,撤销
+Redo,重做
+Execute,执行
+Run,运行
+Stop,停止
+Force Stop,强制停止
+Cancel,取消
+Apply,应用
+OK,确定
+Commit,提交
+Rollback,回滚
+Auto Commit,自动提交
+Clear,清空
+Clear All,全部清空
+Clear Cache,清空缓存
+History,历史
+Favorites,收藏
+Scripts,脚本
+Script,脚本
+Object,对象
+Objects,对象
+Table,表
+Tables,表
+Column,列
+Columns,列
+Row,行
+Rows,行
+Cell,单元格
+Cells,单元格
+Grid,表格
+Result Set,结果集
+Result Sets,结果集
+Log,日志
+Logs,日志
+Monitor,监视器
+Query,查询
+Queries,查询
+Statement,语句
+Statements,语句
+Schema,模式
+Schemas,模式
+Catalog,目录
+Catalogs,目录
+Procedure,过程
+Procedures,过程
+Function,函数
+Functions,函数
+Trigger,触发器
+Triggers,触发器
+Index,索引
+Indexes,索引
+Primary Key,主键
+Foreign Key,外键
+Filter,过滤
+Filters,过滤
+Sort,排序
+Sorting,排序
+Auto Resize,自动调整
+Fit,适应
+Zoom,缩放
+Actual Size,实际大小
+Preview,预览
+Generate,生成
+Compare,比较
+Diff,差异
+Format,格式化
+Compact,压缩
+Uppercase,转为大写
+Lowercase,转为小写
+Comment,注释
+Uncomment,取消注释
+Expand,展开
+Collapse,折叠
+Show,显示
+Hide,隐藏
+Enable,启用
+Disable,禁用
+Default,默认
+Default Values,默认值
+Previous Values,上次使用值
+Selected,选中
+Selection,选区
+Current,当前
+All,全部
+None,无
+Next,下一个
+Previous,上一个
+First,第一个
+Last,最后一个
+Name,名称
+Description,描述
+Type,类型
+Value,值
+Values,值
+Data,数据
+Metadata,元数据
+Cache,缓存
+License,许可证
+User Guide,用户指南
+Support,支持
+About,关于
+Feedback,反馈
+Error,错误
+Warning,警告
+Info,信息
+Information,信息
+Warning,警告
